@@ -1,6 +1,6 @@
-# ADAA Public Replication Package v1.1.4
+# ADAA Research Companion
 
-**Status: PUBLIC RELEASE / SSRN v1.34 FINAL-PUBLIC COMPANION / NO SCIENCE CHANGE.**
+**Current research archive: v1.3.0 (10 December 2026).** The original five-strategy replication package is preserved below as a historical release.
 
 This package accompanies the working paper *Diversify the Decisions, Not Just the Assets: A Practical Architecture for Dynamic Asset Allocation When Strategy Choice Is Uncertain*.
 
@@ -12,21 +12,25 @@ The [daily performance companion](daily-performance-companion/) accompanies the 
 
 ## November 2026 research extension
 
-The [29-page Foundation Research revision (SSRN 7251518)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7251518), dated 30 November 2026, adds a seven-strategy comparison. The [broader strategy-set evidence companion](broader-strategy-companion/) contains derived exhibit data, a monthly-statistics reconciliation script and a file manifest. It does not reproduce the operational strategies or their forecasting rules.
+The historical 29-page Foundation Research revision dated 30 November 2026 added a seven-strategy comparison. The [broader strategy-set evidence companion](broader-strategy-companion/) contains derived exhibit data, a monthly-statistics reconciliation script and a file manifest. It does not reproduce the operational strategies or their forecasting rules.
 
 The original v1.1.4 release and its Zenodo DOI remain unchanged. The sections below document that original five-strategy package. For exact v1.1.4 validation, use the original tagged release or its ZIP, not the expanded default branch.
 
 ## Public resources
 
-- Research dashboard: https://slackquant80.github.io/adaa-slackquant/
+- Current research and evidence: https://research.slackquant.com/research/adaa/
+- Current companion release (v1.3.0): https://github.com/slackquant80/adaa-decision-diversification/releases/tag/v1.3.0
+- Current Zenodo archive (v1.3.0): https://doi.org/10.5281/zenodo.25055931
+- Earlier November companion (v1.2.0): https://doi.org/10.5281/zenodo.24677470
+- Historical research dashboard: https://slackquant80.github.io/adaa-slackquant/
 - Public replication repository: https://github.com/slackquant80/adaa-decision-diversification
 - GitHub release v1.1.4: https://github.com/slackquant80/adaa-decision-diversification/releases/tag/v1.1.4
 - Archived release DOI (v1.1.4): https://doi.org/10.5281/zenodo.22006841
 - Historical v1.1.2 DOI: https://doi.org/10.5281/zenodo.21953502
 
-The working-paper PDF is distributed separately. Its exact filename and SHA-256 binding are recorded in `06_Public_Metadata/PUBLICATION_TARGET_v1.1.4.csv`.
+The working-paper PDF is distributed separately. The current release notes and companion index identify the December manuscript. The historical v1.1.4 paper binding is recorded in `06_Public_Metadata/PUBLICATION_TARGET_v1.1.4.csv`.
 
-## What changed from public v1.1.2
+## Historical five-strategy package: changes from v1.1.2
 
 - paper binding advanced to SSRN v1.34 FINAL PUBLIC / LIVE VERIFIED (26 pages);
 - the active exact exhibit layer advanced to the v1.34 publication renders;
@@ -74,6 +78,6 @@ Public scripts retrieve required public-market inputs locally. Redistribution ri
 
 ## Release status
 
-Version v1.1.4 is the current public replication release for the live-verified SSRN v1.34 manuscript. The immutable GitHub release asset is archived at Zenodo DOI `10.5281/zenodo.22006841`. Public v1.1.2 remains an immutable historical predecessor.
+Version v1.1.4 is the preserved historical replication release for the live-verified SSRN v1.34 manuscript. The immutable GitHub release asset is archived at Zenodo DOI `10.5281/zenodo.22006841`. Public v1.1.2 remains an immutable historical predecessor.
 
 This package validates reproducibility of a retrospective research workflow. It is not a live track record, historical preregistration, or evidence that the current HAA/BAA/ADM/FAA/LAA implementation must remain optimal or effective indefinitely.
