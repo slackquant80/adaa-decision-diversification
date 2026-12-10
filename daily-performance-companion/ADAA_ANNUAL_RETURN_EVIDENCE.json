@@ -1,0 +1,262 @@
+{
+  "scope": "Original five-strategy core; existing frozen daily NAV; net 10 bp/side, initial funding excluded; SPY no turnover. No fresh model or price calculation.",
+  "annual": [
+    {
+      "year": 2008,
+      "partial": true,
+      "start": "2008-05-30",
+      "end": "2008-12-31",
+      "returns": {
+        "ADAA_historical": -0.018529175114350926,
+        "ADAA_equal20": -0.013423280759270129,
+        "Sleeve_HAA": -0.003731254313149135,
+        "Benchmark_60_40_SPY_IEF": -0.16954846634151066,
+        "Benchmark_SPY": -0.3448039863284742
+      }
+    },
+    {
+      "year": 2009,
+      "partial": false,
+      "start": "2008-12-31",
+      "end": "2009-12-31",
+      "returns": {
+        "ADAA_historical": 0.23840487035509783,
+        "ADAA_equal20": 0.2351901308564488,
+        "Sleeve_HAA": 0.31020424738043206,
+        "Benchmark_60_40_SPY_IEF": 0.1258316383035527,
+        "Benchmark_SPY": 0.2635178882767111
+      }
+    },
+    {
+      "year": 2010,
+      "partial": false,
+      "start": "2009-12-31",
+      "end": "2010-12-31",
+      "returns": {
+        "ADAA_historical": 0.14279454130411517,
+        "ADAA_equal20": 0.12931490361736087,
+        "Sleeve_HAA": 0.20737518212975448,
+        "Benchmark_60_40_SPY_IEF": 0.13477115174728316,
+        "Benchmark_SPY": 0.15056142133106665
+      }
+    },
+    {
+      "year": 2011,
+      "partial": false,
+      "start": "2010-12-31",
+      "end": "2011-12-30",
+      "returns": {
+        "ADAA_historical": 0.04528010539317284,
+        "ADAA_equal20": 0.044973551539666756,
+        "Sleeve_HAA": 0.025605618480271097,
+        "Benchmark_60_40_SPY_IEF": 0.07666820096991933,
+        "Benchmark_SPY": 0.01894977158027822
+      }
+    },
+    {
+      "year": 2012,
+      "partial": false,
+      "start": "2011-12-30",
+      "end": "2012-12-31",
+      "returns": {
+        "ADAA_historical": 0.10834237903865285,
+        "ADAA_equal20": 0.10773085050442255,
+        "Sleeve_HAA": 0.12173184474854937,
+        "Benchmark_60_40_SPY_IEF": 0.11133533527790296,
+        "Benchmark_SPY": 0.1599034736874676
+      }
+    },
+    {
+      "year": 2013,
+      "partial": false,
+      "start": "2012-12-31",
+      "end": "2013-12-31",
+      "returns": {
+        "ADAA_historical": 0.07239349921992244,
+        "ADAA_equal20": 0.07908158097346818,
+        "Sleeve_HAA": 0.049687014236168725,
+        "Benchmark_60_40_SPY_IEF": 0.15564692155404258,
+        "Benchmark_SPY": 0.3230776744830193
+      }
+    },
+    {
+      "year": 2014,
+      "partial": false,
+      "start": "2013-12-31",
+      "end": "2014-12-31",
+      "returns": {
+        "ADAA_historical": 0.06039986213195414,
+        "ADAA_equal20": 0.06342515768870127,
+        "Sleeve_HAA": 0.02236760689828854,
+        "Benchmark_60_40_SPY_IEF": 0.11775434789331429,
+        "Benchmark_SPY": 0.13463752694054354
+      }
+    },
+    {
+      "year": 2015,
+      "partial": false,
+      "start": "2014-12-31",
+      "end": "2015-12-31",
+      "returns": {
+        "ADAA_historical": -0.039936620427502456,
+        "ADAA_equal20": -0.04346759337341133,
+        "Sleeve_HAA": -0.03025901473276038,
+        "Benchmark_60_40_SPY_IEF": 0.016452848977129397,
+        "Benchmark_SPY": 0.012343109264250529
+      }
+    },
+    {
+      "year": 2016,
+      "partial": false,
+      "start": "2015-12-31",
+      "end": "2016-12-30",
+      "returns": {
+        "ADAA_historical": 0.08139425876757778,
+        "ADAA_equal20": 0.07715471252722383,
+        "Sleeve_HAA": 0.14220424260371534,
+        "Benchmark_60_40_SPY_IEF": 0.07710621771357151,
+        "Benchmark_SPY": 0.11997940331766288
+      }
+    },
+    {
+      "year": 2017,
+      "partial": false,
+      "start": "2016-12-30",
+      "end": "2017-12-29",
+      "returns": {
+        "ADAA_historical": 0.1778746931300479,
+        "ADAA_equal20": 0.17649004736366347,
+        "Sleeve_HAA": 0.1677937857162548,
+        "Benchmark_60_40_SPY_IEF": 0.1370368909852111,
+        "Benchmark_SPY": 0.21705350099306986
+      }
+    },
+    {
+      "year": 2018,
+      "partial": false,
+      "start": "2017-12-29",
+      "end": "2018-12-31",
+      "returns": {
+        "ADAA_historical": 0.013350266950685308,
+        "ADAA_equal20": 0.016470616383254644,
+        "Sleeve_HAA": 0.044588768894176845,
+        "Benchmark_60_40_SPY_IEF": -0.020484951161972575,
+        "Benchmark_SPY": -0.045689654554786574
+      }
+    },
+    {
+      "year": 2019,
+      "partial": false,
+      "start": "2018-12-31",
+      "end": "2019-12-31",
+      "returns": {
+        "ADAA_historical": 0.1569098583813906,
+        "ADAA_equal20": 0.15363834489205752,
+        "Sleeve_HAA": 0.12614417320617521,
+        "Benchmark_60_40_SPY_IEF": 0.21790543154665376,
+        "Benchmark_SPY": 0.3122386638480472
+      }
+    },
+    {
+      "year": 2020,
+      "partial": false,
+      "start": "2019-12-31",
+      "end": "2020-12-31",
+      "returns": {
+        "ADAA_historical": 0.25548740654811275,
+        "ADAA_equal20": 0.2521039058853174,
+        "Sleeve_HAA": 0.31055811093533103,
+        "Benchmark_60_40_SPY_IEF": 0.15994925916605118,
+        "Benchmark_SPY": 0.18331601399277786
+      }
+    },
+    {
+      "year": 2021,
+      "partial": false,
+      "start": "2020-12-31",
+      "end": "2021-12-31",
+      "returns": {
+        "ADAA_historical": 0.12456077363432816,
+        "ADAA_equal20": 0.11941745198889331,
+        "Sleeve_HAA": 0.19518847284876517,
+        "Benchmark_60_40_SPY_IEF": 0.15042192912175634,
+        "Benchmark_SPY": 0.28728760696788913
+      }
+    },
+    {
+      "year": 2022,
+      "partial": false,
+      "start": "2021-12-31",
+      "end": "2022-12-30",
+      "returns": {
+        "ADAA_historical": -0.06846876386991241,
+        "ADAA_equal20": -0.062109661720583076,
+        "Sleeve_HAA": -0.011887712606976075,
+        "Benchmark_60_40_SPY_IEF": -0.1667219854638019,
+        "Benchmark_SPY": -0.1817536253627181
+      }
+    },
+    {
+      "year": 2023,
+      "partial": false,
+      "start": "2022-12-30",
+      "end": "2023-12-29",
+      "returns": {
+        "ADAA_historical": 0.1226121207791171,
+        "ADAA_equal20": 0.11477187792876498,
+        "Sleeve_HAA": 0.09313832249264253,
+        "Benchmark_60_40_SPY_IEF": 0.1676234396443117,
+        "Benchmark_SPY": 0.2617580505251631
+      }
+    },
+    {
+      "year": 2024,
+      "partial": false,
+      "start": "2023-12-29",
+      "end": "2024-12-31",
+      "returns": {
+        "ADAA_historical": 0.09293069277999866,
+        "ADAA_equal20": 0.0885026466690797,
+        "Sleeve_HAA": 0.051601196373641134,
+        "Benchmark_60_40_SPY_IEF": 0.1410765912238232,
+        "Benchmark_SPY": 0.24886459783507675
+      }
+    },
+    {
+      "year": 2025,
+      "partial": false,
+      "start": "2024-12-31",
+      "end": "2025-12-31",
+      "returns": {
+        "ADAA_historical": 0.22233514995531434,
+        "ADAA_equal20": 0.2070618646089284,
+        "Sleeve_HAA": 0.2642020168177752,
+        "Benchmark_60_40_SPY_IEF": 0.13926568426116526,
+        "Benchmark_SPY": 0.1771905551191475
+      }
+    },
+    {
+      "year": 2026,
+      "partial": true,
+      "start": "2025-12-31",
+      "end": "2026-07-31",
+      "returns": {
+        "ADAA_historical": 0.1324839961191484,
+        "ADAA_equal20": 0.13281061574326825,
+        "Sleeve_HAA": 0.22660548237453226,
+        "Benchmark_60_40_SPY_IEF": 0.05528185860114587,
+        "Benchmark_SPY": 0.10130213504869845
+      }
+    }
+  ],
+  "terminal_wealth": {
+    "ADAA_historical": 5.860278590142096,
+    "ADAA_equal20": 5.667582843472134,
+    "Sleeve_HAA": 8.16856323709318,
+    "Benchmark_60_40_SPY_IEF": 4.337472490702206,
+    "Benchmark_SPY": 7.435917570474523
+  },
+  "source_manuscript_sha256": "5763b548f69562ff1f7a123ac15250a9ee15812a869c17f6ad6aa98814e8fb77",
+  "source_frozen_evidence_sha256": "8a6f86ef774c06e1a74f4578d448e97065b0858ac7795060d4f55d69c97ef97c",
+  "public_scope": "Four columns independently checked from included portfolio NAV paths; SPY annual returns source-reported and compounded to terminal wealth. No daily SPY path distributed."
+}
