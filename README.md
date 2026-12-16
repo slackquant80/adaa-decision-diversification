@@ -1,6 +1,6 @@
 # ADAA Research Companion
 
-**Current research archive: v1.3.0 (10 December 2026).** The original five-strategy replication package is preserved below as a historical release.
+**Current research archive: v1.4.0 (16 December 2026).** The original five-strategy replication package is preserved below as a historical release.
 
 This package accompanies the working paper *Diversify the Decisions, Not Just the Assets: A Practical Architecture for Dynamic Asset Allocation When Strategy Choice Is Uncertain*.
 
@@ -8,7 +8,7 @@ Version v1.1.4 is a freshly rebuilt publication-synchronization successor bound 
 
 ## Defense First aggregate supplement
 
-The [Defense First aggregate supplement](defense-first-companion/) provides the allocation and cost sensitivity in Table 4D, selected stress comparisons and the annual returns in Table C2 for the proposed December 2026 Foundation revision. It contains aggregate evidence and arithmetic checks only, not daily trading decisions or raw-market inputs. The existing versioned archives remain unchanged; the new archive and manuscript revision are tracked separately.
+The [Defense First aggregate supplement](defense-first-companion/) provides the allocation and cost sensitivity in Table 4D, selected stress comparisons and the annual returns in Table C2 for the proposed December 2026 Foundation revision. It contains aggregate evidence and arithmetic checks only, not daily trading decisions or raw-market inputs. The supplement is archived in v1.4.0; the manuscript revision is tracked separately.
 
 ## December 2026 daily performance companion
 
@@ -23,8 +23,9 @@ The original v1.1.4 release and its Zenodo DOI remain unchanged. The sections be
 ## Public resources
 
 - Current research and evidence: https://research.slackquant.com/research/adaa/
-- Current companion release (v1.3.0): https://github.com/slackquant80/adaa-decision-diversification/releases/tag/v1.3.0
-- Current Zenodo archive (v1.3.0): https://doi.org/10.5281/zenodo.25055931
+- Current companion release (v1.4.0): https://github.com/slackquant80/adaa-decision-diversification/releases/tag/v1.4.0
+- Current Zenodo archive (v1.4.0): https://doi.org/10.5281/zenodo.25268147
+- Earlier December companion (v1.3.0): https://doi.org/10.5281/zenodo.25055931
 - Earlier November companion (v1.2.0): https://doi.org/10.5281/zenodo.24677470
 - Historical research dashboard: https://slackquant80.github.io/adaa-slackquant/
 - Public replication repository: https://github.com/slackquant80/adaa-decision-diversification
